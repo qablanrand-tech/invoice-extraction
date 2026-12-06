@@ -1,0 +1,17 @@
+[
+    {
+        "invoice_number": "INV-1001",
+        "date": "2024-08-15",
+        "total": "$6.97"
+    },
+    {
+        "invoice_number": "A-2045",
+        "date": "2024-12-09",
+        "total": "$1250.00"
+    },
+    {
+        "invoice_number": "7783",
+        "date": "2025-03-03",
+        "total": "$89.99"
+    }
+]
